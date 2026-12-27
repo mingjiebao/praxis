@@ -33,8 +33,8 @@ Web Agent 是一个在本地运行、通过浏览器使用的通用 AI 智能体
 准备 Python 3.11 或更新版本。以下为 Windows PowerShell 示例：
 
 ```powershell
-git clone https://github.com/mingjiebao29/web-agent.git
-cd web-agent
+git clone https://github.com/mingjiebao/praxis.git
+cd praxis
 py -3 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -e .
 if (!(Test-Path .env)) { Copy-Item .env.example .env }
@@ -107,7 +107,7 @@ node --test tests/test_*.mjs
 ## 项目目录
 
 ```text
-web-agent/
+praxis/
 ├─ web_agent/       领域契约、应用服务、基础设施与网页实现
 ├─ skills/          三个内置技能及参考资料
 ├─ tests/           Python 与 JavaScript 自动化测试
